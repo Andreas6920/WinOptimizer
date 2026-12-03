@@ -24,6 +24,10 @@
 irm https://git.io/JzrB5 | iex; Start-WinOptimizer
 ```
 
+<p align="center">
+  <img src="assets/winoptimizer-quick-start.gif" width="800" alt="WinOptimizer quick start demo" />
+</p>
+
 <h3 align="center">...Or just pick what you need 👇</h3>
 <br/>
 
