@@ -23,47 +23,46 @@
 irm https://git.io/JzrB5 | iex; Start-WinOptimizer
 ```
 
-
-<br/>
 <h3 align="center">...Or just pick what you need 👇</h3>
+<br/>
 
-Remove Microsoft Bloatware: Apps & Features, startup services, scheduled tasks and printers
+<b>Remove Microsoft Bloatware:</b> Apps & Features, startup services, scheduled tasks and printers
 
 ```powershell
 irm https://git.io/JzrB5 | iex; Start-WinAntiBloat -AllBloatware
 ```
 
-Remove Microsoft Tracking: Disable tracking and data collection
+<b>Remove Microsoft Tracking:</b> Disable tracking and data collection
 
 ```powershell
 irm https://git.io/JzrB5 | iex; Start-WinSecurity -SetPrivacySettings
 ```
 
-Simplify Taskbar: Unpin everything - apps, features etc.
+<b>Simplify Taskbar:</b> Unpin everything - apps, features etc.
 
 ```powershell
 irm https://git.io/JzrB5 | iex; Start-WinAntiBloat -CleanTaskbar; Start-WinSettings -AlignTaskbarLeft
 ```
 
-Simplify Start Menu: Unpin everything - apps, features etc.
+<b>Simplify Start Menu:</b> Unpin everything - apps, features etc.
 
 ```powershell
 irm https://git.io/JzrB5 | iex; Start-WinAntiBloat -CleanStartMenu
 ```
 
-Install Office: Word, Excel, PowerPoint, Outlook, and OneNote (Edition: 2016 Retail) 
+<b>Install Office:</b> Word, Excel, PowerPoint, Outlook, and OneNote (Edition: 2016 Retail) 
 
 ```powershell
 irm https://git.io/JzrB5 | iex; Install-App -Name "Office"
 ```
 
-Install Program Suite: Chrome, VLC, 7Zip
+<b>Install Program Suite:</b> Chrome, VLC, 7Zip
 
 ```powershell
 irm https://git.io/JzrB5 | iex; Install-App -Name "Chrome, VLC, 7zip"
 ```
 
-Optimize Clock: Show seconds and use a 24-hour clock on the taskbar
+<b>Optimize Clock:</b> Show seconds and use a 24-hour clock on the taskbar
 
 ```powershell
 irm https://git.io/JzrB5 | iex; Start-WinSettings -FixClock
