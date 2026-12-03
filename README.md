@@ -4,7 +4,8 @@
 
 # WinOptimizer
 
-### Remove Windows bloat, improve privacy and simplify Windows
+### Remove bloat, improve privacy and simplify your setup
+
 
 <br/>
 
