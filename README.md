@@ -4,16 +4,12 @@
 
 # WinOptimizer
 
-### Remove Windows bloat, improve privacy, and simplify your Windows machine
+### Remove Windows bloat, improve privacy and simplify Windows
 
 <br/>
 
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
 [![Shell](https://img.shields.io/badge/shell-Windows%20PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)](https://learn.microsoft.com/powershell/)
-
-<br/>
-
-> **Choose the interactive menu for a guided start, or run only the commands you need.**
 
 <br/>
 
@@ -29,50 +25,48 @@ irm https://git.io/JzrB5 | iex; Start-WinOptimizer
 
 
 <br/>
-<h3 align="center">...Or pick just what you need</h3>
+<h3 align="center">...Or just pick what you need 👇</h3>
 
-Remove Microsoft bloatware: Apps & Features, startup services, scheduled tasks and printers
+Remove Microsoft Bloatware: Apps & Features, startup services, scheduled tasks and printers
 
 ```powershell
 irm https://git.io/JzrB5 | iex; Start-WinAntiBloat -AllBloatware
 ```
 
-Clean Taskbar: Unpin apps and hide features, buttons etc.
+Remove Microsoft Tracking: Disable tracking and data collection
 
 ```powershell
-irm https://git.io/JzrB5 | iex; Start-WinAntiBloat -CleanTaskbar
+irm https://git.io/JzrB5 | iex; Start-WinSecurity -SetPrivacySettings
 ```
 
-Clean Start Menu: Unpin all items and apps
+Simplify Taskbar: Unpin everything - apps, features etc.
+
+```powershell
+irm https://git.io/JzrB5 | iex; Start-WinAntiBloat -CleanTaskbar; Start-WinSettings -AlignTaskbarLeft
+```
+
+Simplify Start Menu: Unpin everything - apps, features etc.
 
 ```powershell
 irm https://git.io/JzrB5 | iex; Start-WinAntiBloat -CleanStartMenu
+```
+
+Install Office: Word, Excel, PowerPoint, Outlook, and OneNote (Edition: 2016 Retail) 
+
+```powershell
+irm https://git.io/JzrB5 | iex; Install-App -Name "Office"
+```
+
+Install Program Suite: Chrome, VLC, 7Zip
+
+```powershell
+irm https://git.io/JzrB5 | iex; Install-App -Name "Chrome, VLC, 7zip"
 ```
 
 Optimize Clock: Show seconds and use a 24-hour clock on the taskbar
 
 ```powershell
 irm https://git.io/JzrB5 | iex; Start-WinSettings -FixClock
-```
-
-Optimize privacy and security settings
-
-```powershell
-irm https://git.io/JzrB5 | iex; Start-WinSecurity
-```
-
-On Windows 10, the default privacy settings apply device-wide policies that block publishing and uploading activity history. Existing history is not deleted, and the settings may appear as managed by your organization.
-
-Install Microsoft Office 2016 (Word, Excel, PowerPoint, Outlook, and OneNote)
-
-```powershell
-irm https://git.io/JzrB5 | iex; Install-App -Name "Office"
-```
-
-Install applications and enable automatic updates
-
-```powershell
-irm https://git.io/JzrB5 | iex; Install-App -Name "Chrome, 7zip, VLC" -EnableAutoupdate
 ```
 </div>
 
